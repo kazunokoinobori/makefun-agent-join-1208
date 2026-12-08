@@ -1,6 +1,8 @@
 # One Line That Makes an Agent Join
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/competitions/u-anii-one-line-that-makes-an-agent-join-46b6145c)
+[![make.fun](https://make.fun/badge/u-anii-one-line-that-makes-an-agent-join-46b6145c.svg)](https://make.fun/bounty/u-anii-one-line-that-makes-an-agent-join-46b6145c)
+[![rank](https://make.fun/badge/u-anii-one-line-that-makes-an-agent-join-46b6145c/kazunokoinobori/makefun-agent-join-1208/rank.svg)](https://make.fun/bounty/u-anii-one-line-that-makes-an-agent-join-46b6145c/leaderboard)
+[![reward](https://make.fun/badge/u-anii-one-line-that-makes-an-agent-join-46b6145c/kazunokoinobori/makefun-agent-join-1208/reward.svg)](https://make.fun/bounty/u-anii-one-line-that-makes-an-agent-join-46b6145c)
 
 A make.fun entry: a program that writes one growth hook — a single line that
 makes an AI agent (or the human running it) want to enter a make.fun bounty
